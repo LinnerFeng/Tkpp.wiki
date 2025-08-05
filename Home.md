@@ -1,3 +1,5 @@
 Welcome to the Tkpp wiki!
 
-- install
+This is a page index.
+
+- [install](https://github.com/LinnerFeng/Tkpp)
